@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Outputs / logs
+experiments/
+logs/
+outputs/
+onnx_eval_outputs/
+*.csv
+*.txt
+
+# Audio artifacts
+*.wav
+*.flac
+
+# ONNX artifacts generated at runtime
+models/*.onnx
+models/*.onnx.data
